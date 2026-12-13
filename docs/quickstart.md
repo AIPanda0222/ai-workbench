@@ -3,13 +3,19 @@
 ## 第一次建立
 
 1. 下载并解压本仓库；自行选择本地保存位置，不需要上传个人资料。
-2. 新建空目录，将 `starter/` **内容**复制进去，含隐藏的 `.gitignore` 和 `.github/`。复制完成后确认根目录存在 `AGENTS.md`、`README.md`、`knowledge/`、`projects/`、`templates/`。
+2. 新建空目录，将 `starter/` **内容**复制进去，含隐藏的 `.gitignore` 和 `.github/`。复制完成后确认根目录存在 `AGENTS.md`、`README.md`、`knowledge/`、`projects/`、`skills/`、`templates/`。
 3. 在可访问本地目录的智能体里打开该目录。如果它没有自动读 `AGENTS.md`，发送 [启动指令](agent-prompt.md) 并确认它实际读到文件。
 4. 说出一个实际目标，例如“整理一份学习计划”，让智能体先判断工作线与资料边界，再在 `projects/` 下按模板建项目。完成后查看项目 README、交付物与验证记录。
 
 默认模板没有联网、自动执行命令、安装插件或上传资料。不同产品的访问权限和云端处理方式由该产品及你的设置决定；敏感资料加入之前，先了解其数据处理政策。
 
 私人工作台默认不要整体推送到公开仓库。若要分享方法，请在独立目录准备公开副本并逐项审核；`.gitignore` 不能保证隐私。
+
+## 想先试技能登记表？
+
+打开[技能登记指南](../starter/skills/README.md)，把 `skills/registry.md` 复制为 `skills/registry.local.md`。先登记一项常用能力，再让智能体只查一个任务。如果被问到的是它现在没有的工具，正确的回答应该说明缺口，而不是假装执行成功。
+
+不想自己填？试试[给 AI 的维护提示词](../starter/skills/prompts.md)。已有许多 `SKILL.md` 时，可选用本地脚本产生草稿；不装 Python 也能正常使用工作台。
 
 ## 我已有工作台
 

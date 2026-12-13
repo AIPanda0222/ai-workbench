@@ -9,3 +9,8 @@
 *.sqlite*
 .DS_Store
 Thumbs.db
+
+# 个人登记表、本地盘点与生成缓存（仅对未跟踪文件生效）
+/skills/*.local.md
+__pycache__/
+*.py[cod]
